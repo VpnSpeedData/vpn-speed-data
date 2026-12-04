@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "VPN Speed Data: measured VPN speeds by provider and city"
+authors:
+  - name: "VPN Speed Data"
+    website: "https://vpnspeeddata.com/"
+url: "https://vpnspeeddata.com/"
+repository-code: "https://github.com/VpnSpeedData/vpn-speed-data"
+license: CC-BY-4.0
+date-released: "2026-12-04"
+keywords:
+  - vpn
+  - internet speed
+  - speedtest
+  - network performance
+  - dataset
+abstract: >-
+  Medians of download, upload, ping and jitter for commercial VPN providers,
+  per server city, over the last 30 days. Measured around the clock from a
+  test machine in London.
