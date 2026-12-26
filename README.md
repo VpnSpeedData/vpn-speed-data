@@ -7,7 +7,7 @@ A test machine connects to each VPN server city in turn, around the clock, and r
 test through the tunnel. The results are published as they are, good or bad.
 
 <!-- stats -->
-**Snapshot of 25 December 2026:** 384 provider–city rows, 100 countries, built from 25,510 successful tests run between 25 November 2026 and 25 December 2026.
+**Snapshot of 26 December 2026:** 384 provider–city rows, 100 countries, built from 25,175 successful tests run between 26 November 2026 and 26 December 2026.
 <!-- /stats -->
 
 Updated automatically every day at 06:30 UTC.
